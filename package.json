@@ -1,0 +1,41 @@
+{
+  "name": "resilient-payments-client",
+  "version": "1.0.0",
+  "description": "Zero-dependency TypeScript reference client for resilient payment gateway integrations: OAuth single-flight token caching, bounded exponential backoff, idempotency keys, HMAC webhook verification, status recovery, and CSV reconciliation.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "keywords": [
+    "typescript",
+    "payments",
+    "fintech",
+    "idempotency",
+    "webhooks",
+    "hmac",
+    "retry",
+    "reconciliation",
+    "vitest"
+  ],
+  "author": "Daniel Efraín Ruiz Pérez",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.2",
+    "vitest": "^2.1.8"
+  }
+}
